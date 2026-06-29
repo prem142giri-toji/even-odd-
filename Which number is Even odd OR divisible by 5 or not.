@@ -1,0 +1,30 @@
+#include<stdio.h>
+int main(){
+
+int n;
+printf("Enter the number for checking even or odd :");//checking for even or odd number.
+scanf("%d",&n);
+if(n%2==0){
+    printf("Even number");
+}
+else{
+    printf("Odd number");
+}
+
+//second question about divisible
+
+printf("\nEnter the number for checking number is divisible by 5 or not :");//checking for which--
+scanf("%d",&n);
+
+if(n%5==0){
+    printf("Dividual by 5");//number is dividual by 5 or not.
+}
+else{
+    printf("Not dividual by 5");
+}
+
+
+
+
+    return 0;
+}
